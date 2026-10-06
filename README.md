@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Erick 👋</h1>
 
 <p align="center">
-  Future Computer Science student • AI enthusiast • Builder in progress
+  Computer Science student • AI enthusiast • Builder in progress
 </p>
 
 ---
